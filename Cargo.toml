@@ -1,0 +1,18 @@
+[package]
+name = "ara1119"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1119 Mental Health Plan - gradual weekly plans, local and private, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1119"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1119"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
