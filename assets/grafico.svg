@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" role="img" aria-label="Minutes per week">
+  <rect width="880" height="360" rx="20" fill="#121a0c"/>
+  <text x="40" y="46" fill="#f4fbe8" font-size="22" font-weight="bold">ARA 1119 · Minutes per week (demo)</text>
+  <text x="40" y="74" fill="#b5c49a" font-size="14">6 weeks · 204 total minutes · fictional plan</text>
+  <rect x="70" y="270" width="104" height="44" rx="22" fill="#a3e635"/>
+  <text x="122" y="299" text-anchor="middle" fill="#16240a" font-size="19" font-weight="bold">6 min</text>
+  <text x="122" y="336" text-anchor="middle" fill="#b5c49a" font-size="13">week 1</text>
+  <rect x="200" y="236" width="104" height="44" rx="22" fill="#a3e635"/>
+  <text x="252" y="265" text-anchor="middle" fill="#16240a" font-size="19" font-weight="bold">7 min</text>
+  <text x="252" y="302" text-anchor="middle" fill="#b5c49a" font-size="13">week 2</text>
+  <rect x="330" y="202" width="104" height="44" rx="22" fill="#a3e635"/>
+  <text x="382" y="231" text-anchor="middle" fill="#16240a" font-size="19" font-weight="bold">8 min</text>
+  <text x="382" y="268" text-anchor="middle" fill="#b5c49a" font-size="13">week 3</text>
+  <rect x="460" y="168" width="104" height="44" rx="22" fill="#a3e635"/>
+  <text x="512" y="197" text-anchor="middle" fill="#16240a" font-size="19" font-weight="bold">9 min</text>
+  <text x="512" y="234" text-anchor="middle" fill="#b5c49a" font-size="13">week 4</text>
+  <rect x="590" y="134" width="104" height="44" rx="22" fill="#a3e635"/>
+  <text x="642" y="163" text-anchor="middle" fill="#16240a" font-size="19" font-weight="bold">10 min</text>
+  <text x="642" y="200" text-anchor="middle" fill="#b5c49a" font-size="13">week 5</text>
+  <rect x="720" y="100" width="104" height="44" rx="22" fill="#facc15"/>
+  <text x="772" y="129" text-anchor="middle" fill="#16240a" font-size="19" font-weight="bold">11 min</text>
+  <text x="772" y="166" text-anchor="middle" fill="#b5c49a" font-size="13">week 6</text>
+</svg>
