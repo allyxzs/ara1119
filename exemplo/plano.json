@@ -1,0 +1,7 @@
+{
+  "focus": "sleep",
+  "weeks": 4,
+  "minutesPerDay": 15,
+  "daysPerWeek": 5,
+  "startLevel": 3
+}
